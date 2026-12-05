@@ -1763,15 +1763,15 @@ CREATE INDEX IF NOT EXISTS idx_registrations_neighborhood ON registrations(count
             <div className="absolute -left-20 -bottom-20 w-64 h-64 bg-white/5 rounded-full pointer-events-none"></div>
 
             <div className="relative z-10 max-w-3xl space-y-6">
-              <span className="font-mono text-xs font-bold text-amber-300 uppercase tracking-widest block">[ Decentralized Futures ]</span>
+              <span className="font-mono text-xs font-bold text-amber-300 uppercase tracking-widest block">{t.visionBadge}</span>
               <h3 className="font-display font-black text-3xl md:text-5.5xl text-white uppercase tracking-tight leading-none">
-                Our Vision
+                {t.visionTitle}
               </h3>
               <p className="text-sm md:text-base text-blue-100 leading-relaxed font-light">
-                Leveraging over 10 years of experience within global innovation ecosystems—including STEAM education initiatives, international robotics leagues, and grassroots technical networks—YVIA is more than a standard curriculum provider.
+                {t.visionP1}
               </p>
               <p className="text-sm md:text-base text-blue-100 leading-relaxed font-light">
-                We aim to serve as a resource hub and a critical catalyst for community-driven innovation, equipping the next generation with the internal computational intuition and self-reliance to navigate an exponentially complex technology landscape.
+                {t.visionP2}
               </p>
             </div>
           </div>
