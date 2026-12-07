@@ -41,3 +41,4 @@ git push
 echo "================================"
 echo "Commit succeeded. Message: ${commitMsg}"
 echo "================================"
+
